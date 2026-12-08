@@ -1,1 +1,6 @@
-
+📜 Terms of Service (ToS)
+• Acceptable Use: You must use the bot in compliance with Discord's Terms of Service and individual server rules. Any form of spam, abuse, raiding, or exploit attempts may result in restricted access or a permanent block from the bot's features.
+• Music & Audio: Music playback and audio filters rely on external audio and Lavalink nodes. The bot owner is not responsible for temporary downtime, regional voice issues, or third-party stream errors.
+• Moderation, Auto-Mod & Logs: Server owners and administrators who enable moderation, auto-mod (anti-link, anti-spam, anti-badword), chatban/vcban, or logging modules are solely responsible for the actions taken within their servers.
+• Premium & License Keys: Premium memberships and license keys are non-transferable. Abuse, chargebacks, or rule violations may lead to immediate revocation without a refund, and expired or revoked memberships will automatically reset any custom server bot profiles back to default.
+• Availability: The bot is provided on a best-effort basis, and occasional downtime may occur during maintenance or hosting/node outages. These terms may be updated at any time without prior notice.
